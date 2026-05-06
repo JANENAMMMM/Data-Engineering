@@ -1,0 +1,10 @@
+[project]
+name = "presentation-2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fiftyone>=1.15.0",
+    "setuptools>=82.0.1",
+]

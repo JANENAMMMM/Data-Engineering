@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large data files - JSONL, JSON (except config files), CSV for output
+*.jsonl
+output/
+mongo_export/
+*_output*/
+*.csv
+
+# Image files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Fiftyone data
+fiftyone/coco-2017/raw/
+fiftyone/coco-2017/validation/data/
+
+# Large temporary files
+Xanylabeling output/
+temp/
+tmp/
